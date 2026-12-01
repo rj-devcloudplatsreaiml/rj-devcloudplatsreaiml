@@ -1,6 +1,6 @@
 # Rajashekar Jillella
 
-### Platform & Cloud Engineer · Hyderabad, India
+### DevOps & Cloud Engineer · Hyderabad, India
 **GCP & AWS · Kubernetes (GKE / EKS) · Terraform & Ansible · ArgoCD, Atlantis & Jenkins · FinOps & Observability**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rj--devcloudplatsreaiml.github.io-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rj-devcloudplatsreaiml.github.io/)
@@ -12,11 +12,11 @@
 
 ## Professional Summary
 
-Platform and Cloud Engineer with hands-on production experience across **GCP** and **AWS**, **Kubernetes (GKE/EKS)**, **Infrastructure as Code (Terraform, Ansible)**, **CI/CD and GitOps (ArgoCD, Atlantis, Jenkins)**, shift-left security, observability, and cloud FinOps. Experienced in replacing manual environment provisioning with codified self-service workflows, automated PR-driven infrastructure execution, and release telemetry across Linux and Windows environments, while expanding into AI/ML infrastructure and MLOps.
+DevOps and Cloud Engineer with hands-on production experience across **GCP** and **AWS**, **Kubernetes (GKE/EKS)**, **Infrastructure as Code (Terraform, Ansible)**, **CI/CD and GitOps (ArgoCD, Atlantis, Jenkins)**, shift-left security, observability, and cloud FinOps. Experienced in automating build, release, and deployment pipelines, replacing manual environment provisioning with codified infrastructure workflows, and driving release telemetry across Linux and Windows environments, while expanding into AI/ML infrastructure and MLOps.
 
 ---
 
-## Platform & Delivery Flow
+## DevOps & Delivery Flow
 
 ```mermaid
 flowchart LR
